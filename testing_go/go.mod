@@ -1,12 +1,12 @@
 module github.com/sonatype-nexus-community/intentionally-vulnerable-golang-project
 
-go 1.13
+go 1.26.3
 
 replace github.com/go-gitea/gitea => github.com/go-gitea/gitea v1.17.3
 
 require (
 	cloud.google.com/go v0.40.0 // indirect
-	code.gitea.io/gitea v1.22.1
+	code.gitea.io/gitea v1.26.2
 	gitea.com/lunny/levelqueue v0.1.0 // indirect
 	gitea.com/macaron/inject v0.0.0-20190805023432-d4c86e31027a
 	gitea.com/macaron/macaron v1.3.2
